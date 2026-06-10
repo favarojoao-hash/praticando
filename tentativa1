@@ -1,0 +1,15 @@
+html>
+    <head>
+        <title>login</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+      <body>
+        <div.cara>
+      <input type="email">
+      <input type="email">
+      <button>login</button>
+      <img src="download.png" alt="download.png">
+      </div.cara>
+      <a href="https://www.youtube.com/watch?v=K3-aOPalZb8">clique aqui</a>
+      </body>
+</html> 
